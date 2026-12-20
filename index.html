@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neon Cube Run</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrap">
+    <div id="hud">
+      <select id="level" title="Choose level"></select>
+      <div id="attempt">Attempt 1</div>
+      <div id="progress"><div id="progress-fill"></div><span id="progress-text">0%</span></div>
+      <div id="best">Best 0%</div>
+      <button id="restart" type="button" title="Restart (R)">↻ Restart</button>
+    </div>
+    <div id="stage">
+      <canvas id="game" width="960" height="480"></canvas>
+      <div id="overlay">
+        <h1 id="overlay-title">Neon Cube Run</h1>
+        <p id="overlay-sub">Press <kbd>Space</kbd> or click to jump. Hold to keep jumping.</p>
+      </div>
+    </div>
+    <p id="help"><kbd>Space</kbd> / <kbd>↑</kbd> / click: jump, hold to fly &nbsp;·&nbsp; <kbd>R</kbd>: restart</p>
+  </div>
+  <script src="levels.js"></script>
+  <script src="sim.js"></script>
+  <script src="sprites.js"></script>
+  <script src="effects.js"></script>
+  <script src="sounds-data.js"></script>
+  <script src="sounds.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

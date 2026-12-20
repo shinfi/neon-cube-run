@@ -1,0 +1,18 @@
+# Secrets: never commit
+# ElevenLabs API key (and any other keys) belong in one of these, never in tracked files.
+# .mcp.json is safe to commit: it only references ${ELEVENLABS_API_KEY} from the environment.
+.env
+.env.*
+*.key
+*api-key*
+*api_key*
+*apikey*
+elevenlabs*.json
+!elevenlabs-mcp.example.json
+secrets/
+
+# Personal Claude Code settings
+.claude/settings.local.json
+
+# macOS
+.DS_Store

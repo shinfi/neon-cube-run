@@ -1,0 +1,122 @@
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: radial-gradient(ellipse at top, #1b1240 0%, #07060f 70%);
+  color: #e8e6ff;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+body { display: flex; align-items: center; justify-content: center; }
+
+#wrap { width: min(960px, 100vw); padding: 12px; }
+
+#hud {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+#attempt { min-width: 120px; font-size: 20px; text-shadow: 0 0 10px #8f7bff; }
+#best { min-width: 90px; font-size: 14px; opacity: 0.75; }
+
+#progress {
+  position: relative;
+  flex: 1;
+  height: 16px;
+  border-radius: 8px;
+  background: #16132b;
+  border: 1px solid #3a3466;
+  overflow: hidden;
+}
+#progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #4af2ff, #b46cff);
+  box-shadow: 0 0 12px #4af2ff;
+}
+#progress-text {
+  position: absolute;
+  inset: 0;
+  text-align: center;
+  font-size: 11px;
+  line-height: 16px;
+  text-shadow: 0 0 4px #000;
+}
+
+#restart {
+  font: inherit;
+  font-size: 15px;
+  color: #07060f;
+  background: #4af2ff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  box-shadow: 0 0 14px #4af2ff88;
+  transition: transform 0.1s, box-shadow 0.2s;
+}
+#restart:hover { box-shadow: 0 0 22px #4af2ff; }
+#restart:active { transform: scale(0.95); }
+
+#stage { position: relative; }
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid #3a3466;
+  box-shadow: 0 0 40px #5a3dff44;
+  cursor: pointer;
+  touch-action: none;
+}
+
+#overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  text-align: center;
+  transition: opacity 0.25s;
+}
+#overlay.hidden { opacity: 0; }
+#overlay h1 {
+  margin: 0 0 8px;
+  font-size: 48px;
+  letter-spacing: 0.06em;
+  text-shadow: 0 0 18px #b46cff, 0 0 4px #fff;
+}
+#overlay p { margin: 0; font-size: 18px; opacity: 0.9; }
+
+kbd {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 5px;
+  border: 1px solid #6b62b0;
+  background: #1d1938;
+  font-family: inherit;
+  font-size: 0.9em;
+}
+
+#help { text-align: center; font-size: 13px; opacity: 0.6; margin: 10px 0 0; }
+
+#level {
+  font: inherit;
+  font-size: 14px;
+  color: #e8e6ff;
+  background: #16132b;
+  border: 1px solid #3a3466;
+  border-radius: 8px;
+  padding: 6px 8px;
+  cursor: pointer;
+}
